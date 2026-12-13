@@ -1,4 +1,4 @@
-# hostedZIP
+# hostedZIP written by AI
 
 Multi-project repository by [shirushimori](https://github.com/shirushimori).
 
